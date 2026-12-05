@@ -1,6 +1,6 @@
 # Check the length of an AI video before you generate it
 
-![""](images/theme.video-generation.script-first-length.png)
+![Script first: the Video idea box in Transpera video generation](images/theme.video-generation.script-first-length.png)
 
 
 This guide helps marketers and content teams who make short ad videos for a fixed slot. At the end you will have a reviewed script, a duration that fits the slot and a first video to check, without finding out the length only after the video is made.
