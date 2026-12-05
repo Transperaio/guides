@@ -4,6 +4,7 @@ Guides from Transpera
 
 
 
+- ["Check the length of an AI video before you generate it"](theme.video-generation.script-first-length.md)
 - [AI video generation pipeline: generate a video, dub it, choose the captions](angle.video-generation.video-pipeline-overview.md)
 - [Editing a generated video by time reference: point to the moment, describe the change](angle.video-generation.editable-time-frames.md)
 - [Keeping characters consistent across scenes in AI video generation](angle.video-generation.consistent-characters.md)
