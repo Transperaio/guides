@@ -15,4 +15,5 @@ Guides from Transpera
 - [Plan animation across a generated video from one prompt](angle.video-generation.animation-in-video.md)
 - [Reference images for AI video generation: guiding the look of a video](angle.video-generation.reference-images.md)
 - [Schedule automatic posting for a generated video](angle.video-generation.schedule-automatic-posting.md)
+- [Turn a script into narration audio with one of 30 voice samples](angle.video-generation.narration-with-30-voices.md)
 
