@@ -13,6 +13,7 @@ Guides from Transpera
 - [Live translated captions on Google Meet: change the caption language during the call](angle.meeting-assistant.live-captions-language-switch.md)
 - [Plan a week of AI-generated videos and let a scheduler post them](angle.video-generation.scenario-weekly-video-schedule.md)
 - [Plan animation across a generated video from one prompt](angle.video-generation.animation-in-video.md)
+- [Read the credit estimate, draft at 360p, keep 4K for the final cut](video.content-studio-video-generation.md)
 - [Reference images for AI video generation: guiding the look of a video](angle.video-generation.reference-images.md)
 - [Schedule automatic posting for a generated video](angle.video-generation.schedule-automatic-posting.md)
 - [Turn a script into narration audio with one of 30 voice samples](angle.video-generation.narration-with-30-voices.md)
