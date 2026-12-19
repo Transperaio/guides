@@ -18,4 +18,5 @@ Guides from Transpera
 - [Schedule automatic posting for a generated video](angle.video-generation.schedule-automatic-posting.md)
 - [Three rules for buying credits when your video work comes in bursts](video.credits-in-transpera.md)
 - [Turn a script into narration audio with one of 30 voice samples](angle.video-generation.narration-with-30-voices.md)
+- [Write a video idea, review the script, then generate the video](video.transpera-video-generation-product-video.md)
 
