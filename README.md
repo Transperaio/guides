@@ -9,6 +9,7 @@ Guides from Transpera
 - [Choosing reference images that match the look you want for AI video generation](angle.video-generation.tip-choose-reference-images.md)
 - [Editing a generated video by time reference: point to the moment, describe the change](angle.video-generation.editable-time-frames.md)
 - [From a story concept to a video in Content Studio](angle.video-generation.story-concept-to-video.md)
+- [Keep one idea per video when you write a story concept](angle.video-generation.tip-one-idea-per-video.md)
 - [Keeping characters consistent across scenes in AI video generation](angle.video-generation.consistent-characters.md)
 - [Live translated captions on Google Meet: change the caption language during the call](angle.meeting-assistant.live-captions-language-switch.md)
 - [Plan a week of AI-generated videos and let a scheduler post them](angle.video-generation.scenario-weekly-video-schedule.md)
