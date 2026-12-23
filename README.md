@@ -4,6 +4,7 @@ Guides from Transpera
 
 
 
+- ["Integrated voiceover in AI video generation: plan narration with the picture"](angle.video-generation.integrated-voiceover.md)
 - [Check the length of an AI video before you generate it](theme.video-generation.script-first-length.md)
 - [AI video generation pipeline: generate a video, dub it, choose the captions](angle.video-generation.video-pipeline-overview.md)
 - [Choosing reference images that match the look you want for AI video generation](angle.video-generation.tip-choose-reference-images.md)
