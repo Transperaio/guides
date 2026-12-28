@@ -4,6 +4,7 @@ Guides from Transpera
 
 
 
+- ["How to write a story concept for an AI video longer than a minute"](angle.video-generation.writing-a-story-concept.md)
 - ["Integrated voiceover in AI video generation: plan narration with the picture"](angle.video-generation.integrated-voiceover.md)
 - [Check the length of an AI video before you generate it](theme.video-generation.script-first-length.md)
 - [AI video generation pipeline: generate a video, dub it, choose the captions](angle.video-generation.video-pipeline-overview.md)
